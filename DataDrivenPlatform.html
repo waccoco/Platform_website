@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>未來科技之門 - 材料, 半導體, 量子計算</title>
+    <!-- 加載 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .text-glow-blue {
+            text-shadow: 0 0 8px rgba(59, 130, 246, 0.6), 0 0 16px rgba(59, 130, 246, 0.6);
+        }
+        .bg-gradient-tech {
+            background-image: linear-gradient(to top, rgba(17, 24, 39, 0.2), rgba(31, 41, 55, 0.5));
+        }
+
+        /* 材料科學區塊的背景樣式 */
+        #materials {
+            background-image: url('https://plus.unsplash.com/premium_photo-1670274384871-c35bc77ede22?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* 半導體區塊的背景樣式 */
+        #semiconductors {
+            background-image: url('https://plus.unsplash.com/premium_photo-1683121710572-7723bd2e235d?q=80&w=2664&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* 量子計算區塊的背景樣式 */
+        #quantum {
+            background-image: url('https://images.unsplash.com/photo-1733611071273-641506ad35c0?q=80&w=1469&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-200">
+
+    <!-- 導覽列 -->
+    <header class="sticky top-0 z-50 bg-gray-950/80 backdrop-blur-sm p-4 border-b border-gray-800">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-sky-400 text-glow-blue">FutureTech</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#materials" class="hover:text-sky-400 transition duration-300">材料資訊</a>
+                <a href="#semiconductors" class="hover:text-sky-400 transition duration-300">半導體資訊</a>
+                <a href="#quantum" class="hover:text-sky-400 transition duration-300">量子計算</a>
+                <a href="#contact" class="hover:text-sky-400 transition duration-300">聯繫我們</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-sky-400">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden mt-4 text-center">
+            <a href="#materials" class="block py-2 text-sky-400 hover:bg-gray-800 rounded-md">材料資訊</a>
+            <a href="#semiconductors" class="block py-2 text-sky-400 hover:bg-gray-800 rounded-md">半導體資訊</a>
+            <a href="#quantum" class="block py-2 text-sky-400 hover:bg-gray-800 rounded-md">量子計算</a>
+            <a href="#contact" class="block py-2 text-sky-400 hover:bg-gray-800 rounded-md">聯繫我們</a>
+        </div>
+    </header>
+
+    <!-- 主視覺區塊 -->
+    <section class="h-screen flex flex-col justify-center items-center text-center p-4 bg-gradient-tech">
+        <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-white mb-4 text-glow-blue">探索未來科技的前沿</h1>
+        <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mb-8">
+            從奈米級材料的奧秘到半導體的運算奇蹟，再到量子世界的新疆域。我們匯聚最新的資訊，帶您一同洞悉科技的未來。
+        </p>
+        <a href="#materials" class="bg-sky-500 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-sky-600 transition-all duration-300 transform hover:scale-105">
+            立即探索
+        </a>
+    </section>
+
+    <!-- 材料科學區塊 -->
+    <section id="materials" class="h-screen flex flex-col justify-start bg-gray-900 border-t border-b border-gray-800">
+        <div class="container mx-auto px-4 py-16">
+            <a href="https://data-driven-research-repository-dot-mi-platform-415806.de.r.appspot.com/#/materials_informatics" target="_blank"><h2 class="text-3xl font-bold text-center text-sky-400 text-glow-blue mb-12">材料科學</h2></a>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 材料卡片 1 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">石墨烯的超凡潛力</h3>
+                    <p class="text-sm text-gray-400">
+                        作為地球上最薄、最堅固的材料，石墨烯的應用前景廣闊，從超導電池到柔性電子產品，其創新正改變著我們的世界。
+                    </p>
+                </div>
+                <!-- 材料卡片 2 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">奈米材料的微觀革命</h3>
+                    <p class="text-sm text-gray-400">
+                        透過精確控制原子級別的結構，奈米材料正催生出全新的醫藥、能源和環境解決方案，為人類社會帶來根本性的變革。
+                    </p>
+                </div>
+                <!-- 材料卡片 3 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">3D列印材料的未來製造</h3>
+                    <p class="text-sm text-gray-400">
+                        從輕盈而堅固的複合材料，到生物相容的醫療植入物，3D列印技術正以前所未有的速度，重新定義產品的設計與製造流程。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 半導體區塊 -->
+    <section id="semiconductors" class="h-screen flex flex-col justify-start bg-gray-950 border-t border-b border-gray-800">
+        <div class="container mx-auto px-4 py-16">
+            <a href="https://dify101.twman.org/chat/htcnFh0CS5C3PKNf" target="_blank"><h2 class="text-3xl font-bold text-center text-sky-400 text-glow-blue mb-12">半導體</h2></a>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 半導體卡片 1 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">摩爾定律的挑戰與突破</h3>
+                    <p class="text-sm text-gray-400">
+                        隨著晶體管尺寸逼近物理極限，下一代半導體材料如碳奈米管和二維材料，正成為延續運算力增長的希望。
+                    </p>
+                </div>
+                <!-- 半導體卡片 2 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">AI晶片的專用設計</h3>
+                    <p class="text-sm text-gray-400">
+                        為了應對人工智慧龐大的運算需求，專為機器學習優化的半導體架構，如神經形態晶片，正引領著計算方式的革命。
+                    </p>
+                </div>
+                <!-- 半導體卡片 3 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">光子學的未來運算</h3>
+                    <p class="text-sm text-gray-400">
+                        利用光子而非電子來傳輸資訊，光子晶片在速度和能耗方面具有巨大優勢，為超高速數據傳輸和處理開啟了新紀元。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 量子計算區塊 -->
+    <section id="quantum" class="h-screen flex flex-col justify-start bg-gray-900 border-t border-b border-gray-800">
+        <div class="container mx-auto px-4 py-16">
+            <a href="https://www.quvia.ai/" target="_blank"><h2 class="text-3xl font-bold text-center text-sky-400 text-glow-blue mb-12">量子計算</h2></a>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 量子計算卡片 1 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">量子位元與疊加態</h3>
+                    <p class="text-sm text-gray-400">
+                        與傳統位元不同，量子位元可以同時處於0和1的疊加態，這使得量子電腦能夠同時進行海量的運算。
+                    </p>
+                </div>
+                <!-- 量子計算卡片 2 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">量子霸權與應用前景</h3>
+                    <p class="text-sm text-gray-400">
+                        量子電腦在特定問題上展現出超越經典電腦的運算能力，未來在藥物研發、金融建模和密碼學等領域將發揮關鍵作用。
+                    </p>
+                </div>
+                <!-- 量子計算卡片 3 -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-md border border-gray-700">
+                    <h3 class="text-xl font-semibold mb-2 text-white">克服量子雜訊</h3>
+                    <p class="text-sm text-gray-400">
+                        目前量子電腦最大的挑戰是其對環境的敏感性。量子糾錯技術是實現穩定、實用量子計算的必經之路。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部區塊 -->
+    <footer id="contact" class="py-12 bg-gray-950 text-gray-400 text-center border-t border-gray-800">
+        <div class="container mx-auto">
+            <h3 class="text-xl font-bold mb-4 text-white">聯繫我們</h3>
+            <p>
+                <a href="mailto:info@futuretech.com" class="hover:text-sky-400">info@futuretech.com</a>
+            </p>
+            <p class="mt-4 text-sm">&copy; 2024 FutureTech. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Toggle mobile menu
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
